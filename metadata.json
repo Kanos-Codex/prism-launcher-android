@@ -1,0 +1,6 @@
+{
+  "name": "Prism Launcher",
+  "description": "A customizable Android system launcher with menu editing, resizable widgets, bulk file and folder renaming, custom themes and color editing, and AI wallpaper and icon studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

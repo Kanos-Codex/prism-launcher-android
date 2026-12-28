@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Prism Launcher</string>
+    <string name="nav_home">Launcher</string>
+    <string name="nav_menu_editor">Menu Editor</string>
+    <string name="nav_bulk_rename">Bulk Rename</string>
+    <string name="nav_themes">Themes</string>
+    <string name="nav_ai_studio">AI Studio</string>
+    <string name="search_apps_commands_hint">Search apps, menus, or ask Fast AI…</string>
+    <string name="set_default_launcher">Set as Default Home</string>
+    <string name="resize_mode_active">Resize &amp; Layout Mode</string>
+    <string name="menu_editor_title">Hierarchical Menu Editor</string>
+    <string name="menu_editor_subtitle">Add, delete, and reorder app shortcuts, system options, and nested sub-menus</string>
+    <string name="bulk_rename_title">Simultaneous File &amp; Folder Renamer</string>
+    <string name="theme_studio_title">Theme &amp; Live Color Studio</string>
+    <string name="ai_studio_title">Prism AI Creative Engine</string>
+</resources>
